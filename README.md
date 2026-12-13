@@ -2,6 +2,10 @@
 
 > 🇷🇺 Русская версия описания находится ниже · Russian version below.
 
+![Grand Line Neovim](assets/manga-portrait.png)
+
+---
+
 **⚓ Set sail. Write code. Become a legend.**
 
 The Grand Line is calling, Captain! 🌊
