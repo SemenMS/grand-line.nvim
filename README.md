@@ -1,7 +1,5 @@
 # 🏴‍☠️ Grand Line — The Pirate's Neovim
 
-# 🏴‍☠️ Grand Line — The Pirate's Neovim
-
 > 🇷🇺 Русская версия описания находится ниже · Russian version below.
 
 <div align="center">
