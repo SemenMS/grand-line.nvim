@@ -1,6 +1,8 @@
-![Grand Line Neovim Preview](assets/2026_12_13_10_24_37_screenshot.png)
-
 # 🏴‍☠️ Grand Line — The Pirate's Neovim
+
+<div align="center">
+  <img src="assets/2026_12_13_10_24_37_screenshot.png" alt="Grand Line Neovim Preview" width="100%">
+</div>
 
 > 🇷🇺 Русская версия описания находится ниже · Russian version below.
 
