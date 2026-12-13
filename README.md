@@ -1,8 +1,27 @@
 # 🏴‍☠️ Grand Line — The Pirate's Neovim
 
+# 🏴‍☠️ Grand Line — The Pirate's Neovim
+
 > 🇷🇺 Русская версия описания находится ниже · Russian version below.
 
-![Grand Line Neovim](assets/manga-portrait.png)
+<div align="center">
+
+  <img src="./assets/manga-portrait.png" alt="Grand Line Neovim" width="100%">
+
+  <h3>⚓ Set sail. Write code. Become a legend.</h3>
+
+  <img src="https://img.shields.io/badge/Neovim-57A143?style=for-the-badge&logo=neovim&logoColor=white">
+  <img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white">
+  <img src="https://img.shields.io/badge/ONE_PIECE-D4AF37?style=for-the-badge">
+  <img src="https://img.shields.io/badge/GRAND_LINE-101820?style=for-the-badge">
+
+</div>
+
+---
+
+The Grand Line is calling, Captain! 🌊
+
+Welcome aboard the **Thousand Sunny** — a place where programming meets the legendary world of One Piece.
 
 ---
 
