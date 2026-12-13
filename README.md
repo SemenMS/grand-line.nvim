@@ -17,11 +17,6 @@
 
 ---
 
-The Grand Line is calling, Captain! 🌊
-
-Welcome aboard the **Thousand Sunny** — a place where programming meets the legendary world of One Piece.
-
----
 
 **⚓ Set sail. Write code. Become a legend.**
 
