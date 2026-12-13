@@ -4,7 +4,7 @@
 
 <div align="center">
 
-  ![Grand Line Neovim](Grand-Line-Neovim/assets/manga-portrait.png)
+![Grand Line Neovim](Grand-Line-Neovim/assets/2026_12_13_10_24_37_screenshot.png)
 
   <h3>⚓ Set sail. Write code. Become a legend.</h3>
 
