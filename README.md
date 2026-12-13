@@ -50,6 +50,25 @@ Choose your palette. Assemble your crew. Follow your Log Pose.
 
 **👑 The Pirate King isn't the one who has the most plugins — it's the one who codes with the greatest freedom.**
 
+
+### ⚓ Installation — Begin Your Adventure
+
+Ready to set sail across the Grand Line? 🌊
+
+Getting started is simple. Run the following commands from the project root:
+
+```bash
+sh ./install.sh
+NVIM_APPNAME=grand-line nvim
+```
+
+Grand Line uses a separate Neovim profile, keeping your existing configuration untouched.
+
+On the first launch, lazy.nvim will automatically download the required plugins.
+
+> 🏴‍☠️ Your ship is ready, Captain. Let the adventure begin!
+
+
 *The One Piece is waiting for you, Captain.*
 
 ---
@@ -99,6 +118,25 @@ Grand Line — это полноценная среда разработки, в
 Выбери свою палитру. Собери команду. Следуй за своим Log Pose.
 
 **👑 Король пиратов — не тот, у кого больше всего плагинов, а тот, кто обладает наибольшей свободой в написании кода.**
+
+
+### ⚓ Установка — Начни своё приключение
+
+Готов отправиться в путешествие по Гранд Лайн? 🌊
+
+Для установки достаточно выполнить следующие команды из корневой директории проекта:
+
+```bash
+sh ./install.sh
+NVIM_APPNAME=grand-line nvim
+```
+
+Grand Line использует отдельный профиль Neovim, не затрагивая твою существующую конфигурацию.
+
+При первом запуске lazy.nvim автоматически загрузит необходимые плагины.
+
+> 🏴‍☠️ Твой корабль готов, капитан. Да начнётся приключение!
+
 
 ---
 
