@@ -4,10 +4,9 @@
 
 ### ⚓ Set sail. Write code. Become a legend.
 
-![Neovim](https://img.shields.io/badge/Neovim-0.13%2B-57A143?style=for-the-badge&logo=neovim&logoColor=white)
-![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
-![One Piece](https://img.shields.io/badge/ONE_PIECE-D4AF37?style=for-the-badge)
-![Stars](https://img.shields.io/github/stars/SemenMS/Grand-Line-The-Pirate-s-Neovim?style=for-the-badge&color=D4AF37)
+![Stars](https://img.shields.io/github/stars/SemenMS/grand-line.nvim?style=for-the-badge&color=D4AF37)
+![Forks](https://img.shields.io/github/forks/SemenMS/grand-line.nvim?style=for-the-badge&color=57A143)
+![Issues](https://img.shields.io/github/issues/SemenMS/grand-line.nvim?style=for-the-badge)
 
 <img src="Grand-Line-Neovim/assets/2026_12_13_10_24_37_screenshot.png" width="100%" alt="Grand Line Neovim">
 
