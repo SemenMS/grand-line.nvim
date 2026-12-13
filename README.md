@@ -1,26 +1,25 @@
-# 🏴‍☠️ Grand Line — The Pirate's Neovim
-
-> 🇷🇺 Русская версия описания находится ниже · Russian version below.
-
 <div align="center">
 
-![Grand Line Neovim](Grand-Line-Neovim/assets/2026_12_13_10_24_37_screenshot.png)
+# 🏴‍☠️ Grand Line — The Pirate's Neovim
 
-  <h3>⚓ Set sail. Write code. Become a legend.</h3>
+### ⚓ Set sail. Write code. Become a legend.
 
-  <img src="https://img.shields.io/badge/Neovim-57A143?style=for-the-badge&logo=neovim&logoColor=white">
-  <img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white">
-  <img src="https://img.shields.io/badge/ONE_PIECE-D4AF37?style=for-the-badge">
-  <img src="https://img.shields.io/badge/GRAND_LINE-101820?style=for-the-badge">
+![Neovim](https://img.shields.io/badge/Neovim-0.13%2B-57A143?style=for-the-badge&logo=neovim&logoColor=white)
+![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
+![One Piece](https://img.shields.io/badge/ONE_PIECE-D4AF37?style=for-the-badge)
+![Stars](https://img.shields.io/github/stars/SemenMS/Grand-Line-The-Pirate-s-Neovim?style=for-the-badge&color=D4AF37)
 
-</div>
+<img src="Grand-Line-Neovim/assets/2026_12_13_10_24_37_screenshot.png" width="100%" alt="Grand Line Neovim">
+
+**[Features](#features) · [Showcase](#showcase) · [Installation](#installation) · [Keybindings](#keybindings)**
+
+**[🇬🇧 English](#english) | [🇷🇺 Русский](#russian)**
 
 ---
 
+### 🌊 The Grand Line is calling, Captain!
 
-**⚓ Set sail. Write code. Become a legend.**
-
-The Grand Line is calling, Captain! 🌊
+</div>
 
 Welcome aboard the **Thousand Sunny** — a place where programming meets the legendary world of One Piece.
 
